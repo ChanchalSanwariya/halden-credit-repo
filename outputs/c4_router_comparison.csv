@@ -1,0 +1,4 @@
+Metric,Classical ML,Gemini
+Accuracy,0.7,0.825
+Macro-F1,0.6845,0.8185
+"Misroutes per 1,000",300.0,175.0

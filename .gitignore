@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Old implementation
+main_old.py
+report.txt
