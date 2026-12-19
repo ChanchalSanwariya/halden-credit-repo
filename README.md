@@ -68,7 +68,7 @@ Additional MLflow artifact directories may be generated during execution.
 ### Clone the repository
 
 ```bash
-git clone https://github.com/devsan0046/halden-credit-repo.git
+git clone https://github.com/ChanchalSanwariya/halden-credit-repo.git
 cd halden-credit-repo
 ```
 
@@ -265,4 +265,4 @@ outputs/
 
 **Project:** Mini Project 2 — Futurense  
 **Case Study:** Halden Credit — Complaint Desk Triage  
-**GitHub:** https://github.com/devsan0046/halden-credit-repo
+**GitHub:** https://github.com/ChanchalSanwariya/halden-credit-repo.git
